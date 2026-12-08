@@ -4,119 +4,108 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gestión de Cuidado de Mascotas</title>
-    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/petsync.css">
 </head>
-<<<<<<< Updated upstream
-<body>
-=======
-<body class="petsync-integrada pagina-mascotas">
+<body class="petsync pagina-mascotas">
 <header class="ps-header">
     <a href="inicio.html" class="ps-logo">🐾 PETSYNC</a>
     <nav class="ps-nav" aria-label="Navegación principal">
         <a href="inicio.html">Inicio</a>
-        <a href="create-mascota.html">Mascotas</a>
+        <a href="create-mascota.html" class="activo" aria-current="page" data-rol="propietario">Mascotas</a>
         <a href="create-servicios.html">Servicios</a>
         <a href="seguimiento.html">Seguimiento</a>
-        <a href="login.html">Ingresar</a>
+        <a href="login.html" id="accesoDemo">Ingresar</a>
+        <button type="button" id="cerrarDemo" class="ps-oculto">Salir</button>
     </nav>
 </header>
->>>>>>> Stashed changes
-    <h2>Registro de Mascota</h2>
-    <form id="formMascota">
-        <label>Nombre:</label>
-        <input type="text" id="nombre" required>
-        <br><br>
 
-        <label>Especie:</label>
-        <select id="especie" required>
+    <main class="ps-contenedor">
+<section class="ps-hero ps-hero-modulo"><h1>Registro de mascota</h1><p>Administra la información, alimentación y cuidados de tus mascotas.</p></section>
+    <form id="formMascota" class="ps-panel">
+<h2>Información general</h2>
+<div class="ps-form-grid">
+        <div class="ps-campo"><label for="nombre">Nombre:</label><input type="text" id="nombre" required></div>
+
+
+        <div class="ps-campo"><label for="especie">Especie:</label><select id="especie" required>
             <option value="">Seleccione una especie</option>
             <option>Perro</option>
             <option>Gato</option>
             <option>Conejo</option>
             <option>Otro</option>
-        </select>
-        <br><br>
-
-        <label>Raza:</label>
-        <input type="text" id="raza">
-        <br><br>
-
-        <label>Edad:</label>
-        <input type="number" id="edad">
-        <br><br>
-
-        <label>Peso (kg):</label>
-        <input type="number" id="peso">
-        <br><br>
-
-        <label>Fotografía:</label>
-        <input type="file" id="foto" accept="image/*" required> 
-        <br><br>
+        </select></div>
 
 
-        <h3>Alimentación y cuidados</h3>
-        <label>Tipo de alimentación:</label>
-        <select id="alimentacion">
+        <div class="ps-campo"><label for="raza">Raza:</label><input type="text" id="raza"></div>
+
+
+        <div class="ps-campo"><label for="edad">Edad:</label><input type="number" id="edad"></div>
+
+
+        <div class="ps-campo"><label for="peso">Peso (kg):</label><input type="number" id="peso"></div>
+
+
+        <div class="ps-campo"><label for="foto">Fotografía:</label><input type="file" id="foto" accept="image/*" required></div>
+
+
+
+        </div><h2>Alimentación y cuidados</h2><div class="ps-form-grid">
+        <div class="ps-campo"><label for="alimentacion">Tipo de alimentación:</label><select id="alimentacion">
             <option value="">Seleccione una opción</option>
             <option>Alimento seco</option>
             <option>Alimento húmedo</option>
             <option>Dieta especial</option>
             <option>Frutas y verduras</option>
-        </select>
+        </select></div>
 
-        <label>Horarios de alimentación:</label>
-        <select id="horarios">
+        <div class="ps-campo"><label for="horarios">Horarios de alimentación:</label><select id="horarios">
             <option value="">Seleccione los horarios</option>
             <option>7:00 a. m. y 4:00 p. m.</option>
             <option>8:00 a. m. y 5:00 p. m.</option>
             <option>9:00 a. m. y 6:00 p. m.</option>
             <option>7:00 a. m. y 7:00 p. m.</option>
-        </select>
-        <br><br>
-
-        <label>Cuidados especiales:</label>
-        <textarea id="cuidados"></textarea>
-        <br><br>
+        </select></div>
 
 
-        <h3>Información médica</h3>
-        <label>Vacunas:</label>
-        <textarea id="vacunas"></textarea>
-        <br><br>
-
-        <label>Enfermedades o alergias:</label>
-        <textarea id="enfermedades"></textarea>
-        <br><br>
-
-        <label>Nombre del veterinario(a):</label>
-        <input type="text" id="veterinario">
-        <br><br>
-
-        <label>Contacto del veterinario(a):</label>
-        <input type="tel" id="contactoVeterinario">
-        <br><br>
+        <div class="ps-campo"><label for="cuidados">Cuidados especiales:</label><textarea id="cuidados"></textarea></div>
 
 
-        <h3>Contacto de emergencia</h3>
-        <label>Nombre:</label>
-        <input type="text" id="contacto" required>
-        <br><br>
 
-        <label>Teléfono:</label>
-        <input type="tel" id="telefonoEmergencia" required>
-        <br><br>
+        </div><h2>Información médica</h2><div class="ps-form-grid">
+        <div class="ps-campo"><label for="vacunas">Vacunas:</label><textarea id="vacunas"></textarea></div>
 
-        <button type="submit">Registrar mascota</button>
-        <button type="reset">Limpiar</button>
+
+        <div class="ps-campo"><label for="enfermedades">Enfermedades o alergias:</label><textarea id="enfermedades"></textarea></div>
+
+
+        <div class="ps-campo"><label for="veterinario">Nombre del veterinario(a):</label><input type="text" id="veterinario"></div>
+
+
+        <div class="ps-campo"><label for="contactoVeterinario">Contacto del veterinario(a):</label><input type="tel" id="contactoVeterinario"></div>
+
+
+
+        </div><h2>Contacto de emergencia</h2><div class="ps-form-grid">
+        <div class="ps-campo"><label for="contacto">Nombre:</label><input type="text" id="contacto" required></div>
+
+
+        <div class="ps-campo"><label for="telefonoEmergencia">Teléfono:</label><input type="tel" id="telefonoEmergencia" required></div>
+
+
+        </div><div class="ps-acciones"><button class="ps-boton" type="submit">Registrar mascota</button>
+        <button class="ps-boton ps-boton-secundario" type="reset">Limpiar</button></div>
     </form>
 
-    <h2>Fichas de Mascotas</h2>
+    <h2 class="ps-titulo">Fichas de mascotas</h2>
     <div id="listaMascotas"></div>
+</main>
 
     <footer class="ps-footer">
         PETSYNC | Plataforma Web para la Coordinación del Cuidado de Mascotas
     </footer>
-    
+
     <script src="js/script.js"></script>
+    <script src="js/petsync.js"></script>
 </body>
 </html>

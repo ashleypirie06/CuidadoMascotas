@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,29 +6,28 @@
 
     <title>Gestión de Servicios</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/estilos.css">
+
+
+    <link rel="stylesheet" href="css/petsync.css">
 </head>
 
-<<<<<<< Updated upstream
-<body>
-=======
-<body class="petsync-integrada pagina-servicios">
+<body class="petsync pagina-servicios">
 <header class="ps-header">
     <a href="inicio.html" class="ps-logo">🐾 PETSYNC</a>
     <nav class="ps-nav" aria-label="Navegación principal">
         <a href="inicio.html">Inicio</a>
-        <a href="create-mascota.html">Mascotas</a>
-        <a href="create-servicios.html">Servicios</a>
+        <a href="create-mascota.html" data-rol="propietario">Mascotas</a>
+        <a href="create-servicios.html" class="activo" aria-current="page">Servicios</a>
         <a href="seguimiento.html">Seguimiento</a>
-        <a href="login.html">Ingresar</a>
+        <a href="login.html" id="accesoDemo">Ingresar</a>
+        <button type="button" id="cerrarDemo" class="ps-oculto">Salir</button>
     </nav>
 </header>
->>>>>>> Stashed changes
 
-    <main class="container mt-4">
 
-        <header class="mb-4">
+    <main class="ps-contenedor">
+
+        <header class="ps-hero ps-hero-modulo">
             <h1>Gestión de Servicios</h1>
             <p>Administra las solicitudes de cuidado de mascotas.</p>
         </header>
@@ -147,8 +145,9 @@
     <footer class="ps-footer">
         PETSYNC | Plataforma Web para la Coordinación del Cuidado de Mascotas
     </footer>
-    
+
     <script src="js/servicios.js"></script>
 
+    <script src="js/petsync.js"></script>
 </body>
 </html>

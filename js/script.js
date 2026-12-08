@@ -1,3 +1,5 @@
+function escaparHTML(valor) { return String(valor).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
 // funcion para obtener los datos del formulario
 function obtenerDato(id) {
     return document.getElementById(id).value;
@@ -38,34 +40,34 @@ function registrarMascota(event) {
 }
 
 // funcion para crear y mostrar la ficha
-function mostrarFicha(nombre, especie, raza, edad, peso, alimentacion, horarios, 
+function mostrarFicha(nombre, especie, raza, edad, peso, alimentacion, horarios,
     cuidados, vacunas, enfermedades, veterinario, contactoVeterinario, contacto, telefonoEmergencia, imagen) {
 
     let ficha = document.createElement("div");
     ficha.classList.add("ficha");
 
-    ficha.innerHTML = 
+    ficha.innerHTML =
         (imagen !== "" ? "<img src='" + imagen + "' width='150'>" : "") +
-        "<h3>" + nombre + "</h3>" +
-        "<p><strong>Especie:</strong> " + especie + "</p>" +
-        "<p><strong>Raza:</strong> " + raza + "</p>" +
-        "<p><strong>Edad:</strong> " + edad + " años</p>" +
-        "<p><strong>Peso:</strong> " + peso + " kg</p>" +
+        "<h3>" + escaparHTML(nombre) + "</h3>" +
+        "<p><strong>Especie:</strong> " + escaparHTML(especie) + "</p>" +
+        "<p><strong>Raza:</strong> " + escaparHTML(raza) + "</p>" +
+        "<p><strong>Edad:</strong> " + escaparHTML(edad) + " años</p>" +
+        "<p><strong>Peso:</strong> " + escaparHTML(peso) + " kg</p>" +
 
         "<h4>Alimentación y cuidados</h4>" +
-        "<p><strong>Alimentación:</strong> " + alimentacion + "</p>" +
-        "<p><strong>Horarios:</strong> " + horarios + "</p>" +
-        "<p><strong>Cuidados:</strong> " + cuidados + "</p>" +
+        "<p><strong>Alimentación:</strong> " + escaparHTML(alimentacion) + "</p>" +
+        "<p><strong>Horarios:</strong> " + escaparHTML(horarios) + "</p>" +
+        "<p><strong>Cuidados:</strong> " + escaparHTML(cuidados) + "</p>" +
 
         "<h4>Información médica</h4>" +
-        "<p><strong>Vacunas:</strong> " + vacunas + "</p>" +
-        "<p><strong>Enfermedades:</strong> " + enfermedades + "</p>" +
+        "<p><strong>Vacunas:</strong> " + escaparHTML(vacunas) + "</p>" +
+        "<p><strong>Enfermedades:</strong> " + escaparHTML(enfermedades) + "</p>" +
 
         "<h4>Contactos</h4>" +
-        "<p><strong>Veterinario:</strong> " + veterinario + "</p>" +
-        "<p><strong>Contacto del veterinario:</strong> " + contactoVeterinario + "</p>" +
-        "<p><strong>Contacto de emergencia:</strong> " + contacto + "</p>" +
-        "<p><strong>Teléfono de emergencia:</strong> " + telefonoEmergencia + "</p>";
+        "<p><strong>Veterinario:</strong> " + escaparHTML(veterinario) + "</p>" +
+        "<p><strong>Contacto del veterinario:</strong> " + escaparHTML(contactoVeterinario) + "</p>" +
+        "<p><strong>Contacto de emergencia:</strong> " + escaparHTML(contacto) + "</p>" +
+        "<p><strong>Teléfono de emergencia:</strong> " + escaparHTML(telefonoEmergencia) + "</p>";
 
     document.getElementById("listaMascotas").appendChild(ficha);
 }

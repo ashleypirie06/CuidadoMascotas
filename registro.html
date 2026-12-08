@@ -4,20 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PETSYNC | Registro</title>
+
     <link rel="stylesheet" href="css/petsync.css">
 </head>
-<body class="petsync">
+<body class="petsync ">
+<header class="ps-header">
+    <a href="inicio.html" class="ps-logo">🐾 PETSYNC</a>
+    <nav class="ps-nav" aria-label="Navegación principal">
+        <a href="inicio.html">Inicio</a>
+        <a href="create-mascota.html" data-rol="propietario">Mascotas</a>
+        <a href="create-servicios.html">Servicios</a>
+        <a href="seguimiento.html">Seguimiento</a>
+        <a href="login.html" id="accesoDemo">Ingresar</a>
+        <a href="registro.html" class="activo" aria-current="page" id="registroDemo">Registrarse</a>
+        <button type="button" id="cerrarDemo" class="ps-oculto">Salir</button>
+    </nav>
+</header>
 
-    <header class="ps-header">
-        <a href="inicio.html" class="ps-logo">🐾 PETSYNC</a>
-        <nav class="ps-nav" aria-label="Navegación principal">
-            <a href="inicio.html">Inicio</a>
-            <a href="login.html">Ingresar</a>
-            <a href="registro.html" class="activo" aria-current="page">
-                Registrarse
-            </a>
-        </nav>
-    </header>
+
 
     <main class="ps-contenedor">
         <form id="formRegistro" class="ps-formulario">

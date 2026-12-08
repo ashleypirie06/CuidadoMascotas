@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -8,27 +7,28 @@
 
     <title>PETSYNC Seguimiento</title>
 
-    <link rel="stylesheet" href="css/seguimiento.css">
+
+    <link rel="stylesheet" href="css/petsync.css">
 </head>
-    <header class="ps-header">
-        <a href="inicio.html" class="ps-logo">🐾 PETSYNC</a>
 
-        <nav class="ps-nav" aria-label="Navegación principal">
-            <a href="inicio.html" class="activo" aria-current="page">Inicio</a>
-            <a href="create-mascota.html" data-rol="propietario">Mascotas</a>
-            <a href="create-servicios.html">Servicios</a>
-            <a href="seguimiento.html">Seguimiento</a>
-            <a href="login.html" id="accesoDemo">Ingresar</a>
-            <button type="button" id="cerrarDemo" class="ps-oculto">Salir</button>
-        </nav>
-    </header>
-<body>
+<body class="petsync pagina-seguimiento">
+<header class="ps-header">
+    <a href="inicio.html" class="ps-logo">🐾 PETSYNC</a>
+    <nav class="ps-nav" aria-label="Navegación principal">
+        <a href="inicio.html">Inicio</a>
+        <a href="create-mascota.html" data-rol="propietario">Mascotas</a>
+        <a href="create-servicios.html">Servicios</a>
+        <a href="seguimiento.html" class="activo" aria-current="page">Seguimiento</a>
+        <a href="login.html" id="accesoDemo">Ingresar</a>
+        <button type="button" id="cerrarDemo" class="ps-oculto">Salir</button>
+    </nav>
+</header>
 
-    <main class="contenedor">
+    <main class="ps-contenedor">
 
         <!-- bienvenida -->
-        <section class="bienvenida">
-            <h2>Seguimiento del cuidado</h2>
+        <section class="ps-hero ps-hero-modulo">
+            <h1>Seguimiento del cuidado</h1>
             <p>Consulta las actividades y actualizaciones de tu mascota.</p>
         </section>
 
@@ -61,7 +61,7 @@
 
         <section class="seccion">
 
-            <h2>tareas de cuidado</h2>
+            <h2>Tareas de cuidado</h2>
 
             <p>Actividades programadas para Max</p>
 
@@ -70,13 +70,13 @@
                 <input
                     type="text"
                     id="nombreTarea"
-                    placeholder="Nombre de la actividad"
+                    aria-label="Nombre de la actividad" placeholder="Nombre de la actividad"
                     required
                 >
 
                 <input
                     type="time"
-                    id="horaTarea"
+                    id="horaTarea" aria-label="Hora de la tarea"
                     required
                 >
 
@@ -92,9 +92,9 @@
 
         <section class="seccion">
 
-            <h2>observaciones y reportes</h2>
+            <h2>Observaciones y reportes</h2>
 
-            <p>Registra informacion importante sobre el cuidado</p>
+            <p>Registra información importante sobre el cuidado</p>
 
             <form id="formReporte">
 
@@ -167,9 +167,10 @@
     <footer class="ps-footer">
         PETSYNC | Plataforma Web para la Coordinación del Cuidado de Mascotas
     </footer>
-    
+
     <script src="js/seguimiento.js"></script>
 
+    <script src="js/petsync.js"></script>
 </body>
 
 

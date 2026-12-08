@@ -1,3 +1,5 @@
+function escaparHTML(valor) { return String(valor).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
 
 var solicitudes = [];
 
@@ -42,12 +44,12 @@ function mostrarSolicitudes() {
 
         var fila = `
             <tr>
-                <td>${solicitud.cliente}</td>
-                <td>${solicitud.mascota}</td>
-                <td>${solicitud.servicio}</td>
-                <td>${solicitud.fecha}</td>
-                <td>${solicitud.hora}</td>
-                <td>${solicitud.estado}</td>
+                <td>${escaparHTML(solicitud.cliente)}</td>
+                <td>${escaparHTML(solicitud.mascota)}</td>
+                <td>${escaparHTML(solicitud.servicio)}</td>
+                <td>${escaparHTML(solicitud.fecha)}</td>
+                <td>${escaparHTML(solicitud.hora)}</td>
+                <td>${escaparHTML(solicitud.estado)}</td>
                 <td>
                     <button class="btn btn-success btn-sm"
                         onclick="cambiarEstado(${i}, 'Aceptada')">
