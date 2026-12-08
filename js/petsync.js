@@ -1,4 +1,4 @@
-﻿"use strict";
+"use strict";
 
 // Estado temporal del prototipo.
 // No constituye una sesión autenticada por el servidor.
@@ -34,8 +34,8 @@ function configurarDashboard() {
     const salida = document.getElementById("cerrarDemo");
 
     if (usuario) {
-        saludo.textContent = "Bienvenido, " + usuario.nombre;
-        rolActual.textContent =
+        if (saludo) saludo.textContent = "Bienvenido, " + usuario.nombre;
+        if (rolActual) rolActual.textContent =
             "Vista demostrativa del rol: " +
             (usuario.rol === "cuidador" ? "Cuidador" : "Propietario");
 
@@ -72,7 +72,7 @@ function configurarLogin() {
         // La contraseña no se guarda ni se verifica.
         // Este formulario es exclusivamente una demostración visual.
         guardarDemo(nombre, correo, rol);
-        window.location.href = "index.html";
+        window.location.href = "inicio.html";
     });
 }
 
@@ -102,12 +102,12 @@ function configurarRegistro() {
         // Solo se establece un estado temporal de demostración.
         // No se crea ninguna cuenta real ni se almacena la contraseña.
         guardarDemo(nombre, correo, rol);
-        window.location.href = "index.html";
+        window.location.href = "inicio.html";
     });
 }
 
 document.addEventListener("DOMContentLoaded", function() {
-    if (document.getElementById("saludo")) configurarDashboard();
+    configurarDashboard();
     configurarLogin();
     configurarRegistro();
 });
